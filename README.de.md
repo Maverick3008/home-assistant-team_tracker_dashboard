@@ -124,3 +124,7 @@ Dieses Repository enthält eigene, selbst erstellte Brand-Bilder in `images/` un
 - Die Integration funktioniert mit Sensoren, die typische Team-Tracker-Attribute enthalten, zum Beispiel `team_name`, `opponent_name`, `event_name`, `date`, `venue` oder `league_name`.
 - Der Hauptsensor enthält zusätzlich alle Original-Attribute des Quell-Sensors.
 
+
+## Entfernen
+
+Unter Einstellungen → Geräte & Dienste → Team Tracker Dashboard den Eintrag löschen. Die ursprüngliche Team-Tracker-Quelle bleibt erhalten.

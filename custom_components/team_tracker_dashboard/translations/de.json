@@ -12,7 +12,8 @@
     },
     "error": {
       "entity_not_found": "Die ausgewählte Entität wurde nicht gefunden.",
-      "not_team_tracker": "Die ausgewählte Entität sieht nicht wie ein Team-Tracker-Sensor aus. Bitte wähle einen Sensor mit Attributen wie team_name, opponent_name oder event_name."
+      "not_team_tracker": "Die ausgewählte Entität sieht nicht wie ein Team-Tracker-Sensor aus. Bitte wähle einen Sensor mit Attributen wie team_name, opponent_name oder event_name.",
+      "already_configured": "Dieser Team-Tracker-Sensor ist bereits eingerichtet."
     },
     "abort": {
       "already_configured": "Dieser Team-Tracker-Sensor ist bereits eingerichtet."
@@ -31,7 +32,8 @@
     },
     "error": {
       "entity_not_found": "Die ausgewählte Entität wurde nicht gefunden.",
-      "not_team_tracker": "Die ausgewählte Entität sieht nicht wie ein Team-Tracker-Sensor aus."
+      "not_team_tracker": "Die ausgewählte Entität sieht nicht wie ein Team-Tracker-Sensor aus.",
+      "already_configured": "Dieser Team-Tracker-Sensor ist bereits eingerichtet."
     }
   }
 }

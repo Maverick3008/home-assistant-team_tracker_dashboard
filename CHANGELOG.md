@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Prevent duplicate sources when editing options or adding another team. Correct repository links and remove redundant entry storage.
+
 ## 1.0.2
 
 - Added Home Assistant local brand images in `custom_components/team_tracker_dashboard/brand/`.

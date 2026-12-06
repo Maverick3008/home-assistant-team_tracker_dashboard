@@ -124,3 +124,7 @@ This repository includes original, self-created brand images in `images/` and `c
 - The integration expects typical Team Tracker attributes such as `team_name`, `opponent_name`, `event_name`, `date`, `venue`, or `league_name`.
 - The main sensor exposes all original source attributes as attributes.
 
+
+## Removal
+
+Delete the entry under Settings → Devices & services → Team Tracker Dashboard. The original Team Tracker source remains installed.

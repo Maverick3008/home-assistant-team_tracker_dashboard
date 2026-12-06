@@ -168,6 +168,12 @@ class TeamTrackerDashboardConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 errors["base"] = "entity_not_found"
             elif not _looks_like_team_tracker(self.hass, source_entity):
                 errors["base"] = "not_team_tracker"
+            elif any(
+                other.entry_id != None
+                and other.options.get(CONF_SOURCE_ENTITY, other.data.get(CONF_SOURCE_ENTITY)) == source_entity
+                for other in self.hass.config_entries.async_entries(DOMAIN)
+            ):
+                errors["base"] = "already_configured"
             else:
                 await self.async_set_unique_id(source_entity)
                 self._abort_if_unique_id_configured()
@@ -221,6 +227,12 @@ class TeamTrackerDashboardOptionsFlow(config_entries.OptionsFlow):
                 errors["base"] = "entity_not_found"
             elif not _looks_like_team_tracker(self.hass, source_entity):
                 errors["base"] = "not_team_tracker"
+            elif any(
+                other.entry_id != self._config_entry.entry_id
+                and other.options.get(CONF_SOURCE_ENTITY, other.data.get(CONF_SOURCE_ENTITY)) == source_entity
+                for other in self.hass.config_entries.async_entries(DOMAIN)
+            ):
+                errors["base"] = "already_configured"
             else:
                 return self.async_create_entry(
                     title="",

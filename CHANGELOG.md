@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.4
+
+- Use native device-prefixed sensor names, keep unique IDs, retry missing sources and normalize local brand images.
+
 ## 1.0.3
 
 - Prevent duplicate sources when editing options or adding another team. Correct repository links and remove redundant entry storage.

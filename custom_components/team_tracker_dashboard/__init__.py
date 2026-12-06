@@ -4,12 +4,17 @@ from __future__ import annotations
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import ConfigEntryNotReady
 
 from .const import PLATFORMS
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up Team Tracker Dashboard from a config entry."""
+    source = entry.options.get("source_entity", entry.data.get("source_entity"))
+    if not source or hass.states.get(source) is None:
+        raise ConfigEntryNotReady(f"Waiting for source entity {source}")
+
 
     entry.async_on_unload(entry.add_update_listener(_async_update_listener))
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)

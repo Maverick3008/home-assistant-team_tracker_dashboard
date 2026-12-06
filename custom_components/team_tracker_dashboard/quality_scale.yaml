@@ -2,7 +2,7 @@
 rules:
   action-setup: {status: exempt, comment: No custom actions}
   appropriate-polling: done
-  brands: {status: todo, comment: Review 512px primary image sizes}
+  brands: done
   common-modules: done
   config-flow: done
   config-flow-test-coverage: done
@@ -15,8 +15,8 @@ rules:
   docs-triggers: {status: exempt, comment: No custom triggers}
   entity-event-setup: done
   entity-unique-id: done
-  has-entity-name: todo
+  has-entity-name: done
   runtime-data: {status: exempt, comment: No separate runtime state}
   test-before-configure: done
-  test-before-setup: todo
+  test-before-setup: done
   unique-config-entry: done

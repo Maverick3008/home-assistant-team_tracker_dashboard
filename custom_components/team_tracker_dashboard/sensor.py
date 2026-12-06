@@ -373,7 +373,7 @@ class TeamTrackerDashboardSensor(SensorEntity):
     """A sensor that mirrors and formats Team Tracker data."""
 
     _attr_should_poll = False
-    _attr_has_entity_name = False
+    _attr_has_entity_name = True
 
     def __init__(
         self,
@@ -387,7 +387,7 @@ class TeamTrackerDashboardSensor(SensorEntity):
         self._entry = entry
         self._source_entity = source_entity
         self._display_name = display_name
-        self._attr_name = f"{display_name} {description.name}"
+        self._attr_name = description.name
         self._attr_unique_id = f"{entry.entry_id}_{description.key}"
 
     async def async_added_to_hass(self) -> None:
